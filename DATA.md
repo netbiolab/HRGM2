@@ -116,6 +116,7 @@ To reconstruct, ```cat HRGMv2_Kraken2_Concat_DB.part_* > HRGM2_Kraken2_Concat_DB
 - (Usage) Use downloaded files to replace the files with the same names in the Kraken2 database folder
 ### Zenodo DOI
 N/A
+
 ---
 ## Nonredundant genomes
 ### Description
