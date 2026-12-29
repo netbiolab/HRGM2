@@ -111,6 +111,11 @@ This dataset has been split.
 
 To reconstruct, ```cat HRGMv2_Kraken2_Concat_DB.part_* > HRGM2_Kraken2_Concat_DB.tar.gz```
 
+### [Additional: HRGM2_Concat_150bp_Bracken_DB_v3.1]
+- 150bp bracken database built with Bracken v3.1
+- (Usage) Use downloaded files to replace the files with the same names in the Kraken2 database folder
+### Zenodo DOI
+N/A
 ---
 ## Nonredundant genomes
 ### Description
